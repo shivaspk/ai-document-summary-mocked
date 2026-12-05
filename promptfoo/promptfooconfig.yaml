@@ -35,7 +35,8 @@ tests:
         value: "January 2027"
       - type: contains
         value: "December 2027"
-
+      - type: contains
+        value: "NON_EXISTENT_EXPECTED_TEXT"
   - description: Do not invent unsupported details
     vars:
       document: |
